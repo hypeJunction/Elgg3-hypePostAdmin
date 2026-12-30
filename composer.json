@@ -18,7 +18,7 @@
 		}
 	],
 	"extra": {
-		"installer-name": "hypePostAdmin",
+		"installer-name": "hypepostadmin",
 		"elgg-plugin": {
 			"id": "hypepostadmin"
 		}
